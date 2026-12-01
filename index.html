@@ -6,8 +6,8 @@
 <title>断开式转向梯形 · 阿克曼转角计算器</title>
 <meta name="description" content="断开式（分段拉杆）转向梯形阿克曼转角计算与误差评价工具">
 <meta name="theme-color" content="#0b8a4b">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22116%22%20fill%3D%22%230b8a4b%22%2F%3E%0A%20%20%3Crect%20x%3D%22104%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Crect%20x%3D%22338%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20208h164%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.38%22%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M174%20208l60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M338%20208l-60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M234%20304h44%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%22174%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22338%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%3C%2Fsvg%3E%0A">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%E9%97%83%E5%9E%AE%E5%8E%A0%E9%8F%87%E8%89%B0%E6%B5%86%E7%91%99%E6%8E%95%EE%85%B8%E7%BB%A0%E6%A5%80%E6%AB%92%22%2C%22short_name%22%3A%22%E9%97%83%E5%9E%AE%E5%8E%A0%E9%8F%87%3F%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f5f7fa%22%2C%22theme_color%22%3A%22%230b8a4b%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%2520512%2520512%2522%2520width%253D%2522512%2522%2520height%253D%2522512%2522%253E%250A%2520%2520%253Crect%2520width%253D%2522512%2522%2520height%253D%2522512%2522%2520rx%253D%2522116%2522%2520fill%253D%2522%25230b8a4b%2522%252F%253E%250A%2520%2520%253Crect%2520x%253D%2522104%2522%2520y%253D%2522128%2522%2520width%253D%252270%2522%2520height%253D%2522256%2522%2520rx%253D%252235%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%2520%2520%253Crect%2520x%253D%2522338%2522%2520y%253D%2522128%2522%2520width%253D%252270%2522%2520height%253D%2522256%2522%2520rx%253D%252235%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%2520%2520%253Cpath%2520d%253D%2522M174%2520208h164%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252210%2522%2520stroke-linecap%253D%2522round%2522%2520opacity%253D%2522.38%2522%252F%253E%250A%2520%2520%253Cg%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252224%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%253E%250A%2520%2520%2520%2520%253Cpath%2520d%253D%2522M174%2520208l60%252096%2522%252F%253E%250A%2520%2520%2520%2520%253Cpath%2520d%253D%2522M338%2520208l-60%252096%2522%252F%253E%250A%2520%2520%2520%2520%253Cpath%2520d%253D%2522M234%2520304h44%2522%252F%253E%250A%2520%2520%253C%252Fg%253E%250A%2520%2520%253Ccircle%2520cx%253D%2522174%2522%2520cy%253D%2522208%2522%2520r%253D%252213%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%2520%2520%253Ccircle%2520cx%253D%2522338%2522%2520cy%253D%2522208%2522%2520r%253D%252213%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%253C%252Fsvg%253E%250A%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%22%7D%5D%7D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22116%22%20fill%3D%22%230b8a4b%22%2F%3E%0A%20%20%3Crect%20x%3D%22104%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Crect%20x%3D%22338%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20208h164%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.38%22%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M174%20208l60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M338%20208l-60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M234%20304h44%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%22174%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22338%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%3C%2Fsvg%3E%0A" type="image/svg+xml">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22116%22%20fill%3D%22%230b8a4b%22%2F%3E%0A%20%20%3Crect%20x%3D%22104%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Crect%20x%3D%22338%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20208h164%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.38%22%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M174%20208l60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M338%20208l-60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M234%20304h44%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%22174%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22338%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%3C%2Fsvg%3E%0A">
 <style>
   :root{
@@ -427,7 +427,7 @@
     r: 90,      // 转向节臂长 mm
     gamma: 70,  // 梯形底角 °（节臂与车轴夹角）
     sMax: 40,   // 最大齿条行程 mm（单侧）
-    steps: 120  // 计算点数（保持偶数，使 s=0 落在采样点上）
+    steps: 480  // 计算点数（保持偶数，使 s=0 落在采样点上）
   };
 
   function normAngle(a) {
@@ -861,7 +861,9 @@
       xMax: xMax, yMin: 0, yMax: yMax,
       xLabel: '内轮转角 (°)', yLabel: '外轮转角 (°)',
       series: series,
-      marker: mk
+      marker: mk,
+      src: prof,
+      hint: function (p) { return '内 ' + p.inner.toFixed(2) + '°  外 ' + p.outer.toFixed(2) + '°  误差 ' + p.err.toFixed(2) + '°'; }
     });
 
     var maxAbs = 0;
@@ -871,7 +873,9 @@
       xMax: xMax, yMin: -yTop, yMax: yTop,
       xLabel: '内轮转角 (°)', yLabel: '误差 (°)',
       series: [{ pts: errs, color: '#0b8a4b', width: 2.6 }],
-      marker: mkErr
+      marker: mkErr,
+      src: prof,
+      hint: function (p) { return '内 ' + p.inner.toFixed(2) + '°  误差 ' + p.err.toFixed(2) + '°'; }
     });
   }
 
@@ -885,17 +889,27 @@
     var out = [];
     out.push('<rect x="' + x0 + '" y="' + y1 + '" width="' + (x1 - x0) + '" height="' + (y0 - y1) + '" fill="#fcfdfe"/>');
 
-    var v;
-    for (v = 0; v <= o.xMax + 1e-9; v += 5) {
-      out.push('<line x1="' + X(v) + '" y1="' + y1 + '" x2="' + X(v) + '" y2="' + y0 + '" stroke="#eef0f3"/>');
-      out.push('<text x="' + X(v) + '" y="' + (y0 + 16) + '" text-anchor="middle" font-size="11" fill="#8b919a">' + v + '</text>');
+    var v, span, yMajor, yMinor, isM;
+    function mult(a, b) { return Math.abs(a / b - Math.round(a / b)) < 1e-6; }
+
+    // 纵向细网格 1°，主线 5°
+    for (v = 0; v <= o.xMax + 1e-9; v += 1) {
+      isM = mult(v, 5);
+      out.push('<line x1="' + X(v).toFixed(2) + '" y1="' + y1 + '" x2="' + X(v).toFixed(2) + '" y2="' + y0 +
+               '" stroke="' + (isM ? '#e9edf2' : '#f7f9fb') + '" stroke-width="' + (isM ? 1 : 0.8) + '"/>');
+      if (isM) out.push('<text x="' + X(v).toFixed(2) + '" y="' + (y0 + 16) + '" text-anchor="middle" font-size="11" fill="#8b919a">' + v + '</text>');
     }
-    var span = o.yMax - o.yMin;
-    var yStep = span <= 4 ? 1 : (span <= 10 ? 2 : 5);
-    for (v = Math.ceil(o.yMin / yStep) * yStep; v <= o.yMax + 1e-9; v += yStep) {
-      out.push('<line x1="' + x0 + '" y1="' + Y(v) + '" x2="' + x1 + '" y2="' + Y(v) + '" stroke="#eef0f3"/>');
-      out.push('<text x="' + (x0 - 7) + '" y="' + (Y(v) + 4) + '" text-anchor="end" font-size="11" fill="#8b919a">' +
-               (Math.round(v * 10) / 10) + '</text>');
+
+    // 横向：主刻度自适应，半格细网格
+    span = o.yMax - o.yMin;
+    yMajor = span <= 3 ? 0.5 : (span <= 8 ? 1 : (span <= 20 ? 2 : 5));
+    yMinor = yMajor / 2;
+    for (v = Math.ceil(o.yMin / yMinor) * yMinor; v <= o.yMax + 1e-9; v += yMinor) {
+      isM = mult(v, yMajor);
+      out.push('<line x1="' + x0 + '" y1="' + Y(v).toFixed(2) + '" x2="' + x1 + '" y2="' + Y(v).toFixed(2) +
+               '" stroke="' + (isM ? '#e9edf2' : '#f7f9fb') + '" stroke-width="' + (isM ? 1 : 0.8) + '"/>');
+      if (isM) out.push('<text x="' + (x0 - 7) + '" y="' + (Y(v) + 4).toFixed(2) + '" text-anchor="end" font-size="11" fill="#8b919a">' +
+               (Math.round(v * 100) / 100) + '</text>');
     }
 
     out.push('<line x1="' + x0 + '" y1="' + Y(0) + '" x2="' + x1 + '" y2="' + Y(0) + '" stroke="#c9ced6" stroke-width="1.2"/>');
@@ -919,7 +933,62 @@
       out.push('<circle cx="' + X(o.marker[0]) + '" cy="' + Y(o.marker[1]) + '" r="4.5" fill="#ffffff" stroke="#0b8a4b" stroke-width="2.5"/>');
     }
 
+    // 十字准线（悬停 / 触摸读取精确值）
+    out.push('<g class="xh" opacity="0" pointer-events="none">' +
+      '<line class="xl" stroke="#0b8a4b" stroke-width="1" stroke-dasharray="3 3" opacity=".55"/>' +
+      '<line class="yl" stroke="#0b8a4b" stroke-width="1" stroke-dasharray="3 3" opacity=".25"/>' +
+      '<circle class="xd" r="3.6" fill="#ffffff" stroke="#0b8a4b" stroke-width="2"/>' +
+      '<rect class="xb" rx="4" fill="#ffffff" stroke="#d5dae1"/>' +
+      '<text class="xt" font-size="11.5" fill="#2b2f36"></text>' +
+      '</g>');
+
     svg.innerHTML = out.join('');
+    svg._geo = { X: X, Y: Y, o: o, W: W, H: H, x0: x0, x1: x1, y0: y0, y1: y1 };
+    svg._xg = {
+      g: svg.querySelector('.xh'),
+      v: svg.querySelector('.xl'),
+      h: svg.querySelector('.yl'),
+      d: svg.querySelector('.xd'),
+      b: svg.querySelector('.xb'),
+      t: svg.querySelector('.xt')
+    };
+    if (!svg._bound) { bindCrosshair(svg); svg._bound = true; }
+  }
+
+  // 十字准线交互：鼠标移动或手指按住拖动时读取该处精确数值
+  function bindCrosshair(svg) {
+    svg.style.touchAction = 'pan-y';
+    function hide() { if (svg._xg && svg._xg.g) svg._xg.g.setAttribute('opacity', '0'); }
+    function move(ev) {
+      var g = svg._geo, xg = svg._xg;
+      if (!g || !xg || !xg.g || !g.o.src || !g.o.src.length) return;
+      var r = svg.getBoundingClientRect();
+      if (!r.width) return;
+      var px = (ev.clientX - r.left) * (g.W / r.width);
+      px = Math.max(g.x0, Math.min(g.x1, px));
+      var vx = (px - g.x0) / (g.x1 - g.x0) * g.o.xMax;
+      var src = g.o.src, best = 0, bd = Infinity, i, dd;
+      for (i = 0; i < src.length; i++) { dd = Math.abs(src[i].inner - vx); if (dd < bd) { bd = dd; best = i; } }
+      var p = src[best];
+      var cx = g.X(p.inner), cy = g.Y(g.o.series[g.o.series.length - 1].pts[best][1]);
+      var txt = g.o.hint ? g.o.hint(p) : (p.inner.toFixed(1) + '°');
+      xg.v.setAttribute('x1', cx); xg.v.setAttribute('x2', cx);
+      xg.v.setAttribute('y1', g.y1); xg.v.setAttribute('y2', g.y0);
+      xg.h.setAttribute('x1', g.x0); xg.h.setAttribute('x2', cx);
+      xg.h.setAttribute('y1', cy); xg.h.setAttribute('y2', cy);
+      xg.d.setAttribute('cx', cx); xg.d.setAttribute('cy', cy);
+      var w = txt.length * 6.6 + 14;
+      var bx = Math.max(g.x0 + 2, Math.min(g.x1 - w - 2, cx + 10));
+      var by = Math.max(g.y1 + 2, Math.min(g.y0 - 24, cy - 30));
+      xg.b.setAttribute('x', bx); xg.b.setAttribute('y', by);
+      xg.b.setAttribute('width', w); xg.b.setAttribute('height', 20);
+      xg.t.setAttribute('x', bx + 7); xg.t.setAttribute('y', by + 14);
+      xg.t.textContent = txt;
+      xg.g.setAttribute('opacity', '1');
+    }
+    svg.addEventListener('pointermove', move);
+    svg.addEventListener('pointerdown', move);
+    svg.addEventListener('pointerleave', hide);
   }
 
   function renderTable(res) {
