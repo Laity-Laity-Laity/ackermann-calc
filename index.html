@@ -76,9 +76,9 @@
   .btn.primary:hover{background:var(--brand-dark)}
   .btn.wide{grid-column:1 / -1}
 
-  .readouts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-  .readout{font-size:13px;color:var(--muted);background:#f5f6f8;border-radius:8px;padding:5px 10px}
-  .readout b{color:var(--text);font-size:14px;font-weight:600}
+  .readouts{display:grid;gap:8px;margin-bottom:12px}
+  .readout{display:flex;align-items:baseline;gap:6px;font-size:13px;color:var(--muted);background:#f5f6f8;border-radius:8px;padding:8px 12px}
+  .readout b{color:var(--text);font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
   .readout em{font-style:normal;color:var(--brand-dark);background:var(--brand-soft);
               border-radius:6px;padding:1px 5px;font-size:11px;margin-left:4px}
 
@@ -827,9 +827,9 @@
     // 读数
     var innerIsLeft = Math.abs(pt.dL) >= Math.abs(pt.dR);
     readouts.innerHTML =
-      '<span class="readout">左轮 <b>' + Math.abs(pt.dL).toFixed(1) + '°</b>' + (innerIsLeft ? '<em>内</em>' : '<em>外</em>') + '</span>' +
-      '<span class="readout">右轮 <b>' + Math.abs(pt.dR).toFixed(1) + '°</b>' + (innerIsLeft ? '<em>外</em>' : '<em>内</em>') + '</span>' +
-      '<span class="readout">齿条 <b>' + (pt.s > 0 ? '+' : '') + pt.s.toFixed(1) + '</b> mm</span>';
+      '<span class="readout">左轮' + (innerIsLeft ? '<em>内</em>' : '<em>外</em>') + '<b>' + Math.abs(pt.dL).toFixed(1) + '°</b></span>' +
+      '<span class="readout">右轮' + (innerIsLeft ? '<em>外</em>' : '<em>内</em>') + '<b>' + Math.abs(pt.dR).toFixed(1) + '°</b></span>' +
+      '<span class="readout">齿条<b>' + (pt.s > 0 ? '+' : '') + pt.s.toFixed(1) + ' mm</b></span>';
   }
 
   function renderCharts(res) {
