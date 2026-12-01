@@ -6,9 +6,9 @@
 <title>断开式转向梯形 · 阿克曼转角计算器</title>
 <meta name="description" content="断开式（分段拉杆）转向梯形阿克曼转角计算与误差评价工具">
 <meta name="theme-color" content="#0b8a4b">
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%E9%97%83%E5%9E%AE%E5%8E%A0%E9%8F%87%E8%89%B0%E6%B5%86%E7%91%99%E6%8E%95%EE%85%B8%E7%BB%A0%E6%A5%80%E6%AB%92%22%2C%22short_name%22%3A%22%E9%97%83%E5%9E%AE%E5%8E%A0%E9%8F%87%3F%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f5f7fa%22%2C%22theme_color%22%3A%22%230b8a4b%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%2520512%2520512%2522%2520width%253D%2522512%2522%2520height%253D%2522512%2522%253E%250A%2520%2520%253Crect%2520width%253D%2522512%2522%2520height%253D%2522512%2522%2520rx%253D%2522116%2522%2520fill%253D%2522%25230b8a4b%2522%252F%253E%250A%2520%2520%253Crect%2520x%253D%2522104%2522%2520y%253D%2522128%2522%2520width%253D%252270%2522%2520height%253D%2522256%2522%2520rx%253D%252235%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%2520%2520%253Crect%2520x%253D%2522338%2522%2520y%253D%2522128%2522%2520width%253D%252270%2522%2520height%253D%2522256%2522%2520rx%253D%252235%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%2520%2520%253Cpath%2520d%253D%2522M174%2520208h164%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252210%2522%2520stroke-linecap%253D%2522round%2522%2520opacity%253D%2522.38%2522%252F%253E%250A%2520%2520%253Cg%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252224%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%253E%250A%2520%2520%2520%2520%253Cpath%2520d%253D%2522M174%2520208l60%252096%2522%252F%253E%250A%2520%2520%2520%2520%253Cpath%2520d%253D%2522M338%2520208l-60%252096%2522%252F%253E%250A%2520%2520%2520%2520%253Cpath%2520d%253D%2522M234%2520304h44%2522%252F%253E%250A%2520%2520%253C%252Fg%253E%250A%2520%2520%253Ccircle%2520cx%253D%2522174%2522%2520cy%253D%2522208%2522%2520r%253D%252213%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%2520%2520%253Ccircle%2520cx%253D%2522338%2522%2520cy%253D%2522208%2522%2520r%253D%252213%2522%2520fill%253D%2522%2523ffffff%2522%252F%253E%250A%253C%252Fsvg%253E%250A%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%22%7D%5D%7D">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%E9%97%83%E5%9E%AE%E5%8E%A0%E9%8F%87%E8%89%B0%E6%B5%86%E7%91%99%E6%8E%95%EE%85%B8%E7%BB%A0%E6%A5%80%E6%AB%92%22%2C%22short_name%22%3A%22%E9%97%83%E5%9E%AE%E5%8E%A0%E9%8F%87%3F%2C%22start_url%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f5f7fa%22%2C%22theme_color%22%3A%22%230b8a4b%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22icon-512.png%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fpng%22%2C%22purpose%22%3A%22any%22%7D%5D%7D">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22116%22%20fill%3D%22%230b8a4b%22%2F%3E%0A%20%20%3Crect%20x%3D%22104%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Crect%20x%3D%22338%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20208h164%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.38%22%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M174%20208l60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M338%20208l-60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M234%20304h44%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%22174%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22338%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%3C%2Fsvg%3E%0A" type="image/svg+xml">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22116%22%20fill%3D%22%230b8a4b%22%2F%3E%0A%20%20%3Crect%20x%3D%22104%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Crect%20x%3D%22338%22%20y%3D%22128%22%20width%3D%2270%22%20height%3D%22256%22%20rx%3D%2235%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20208h164%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.38%22%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M174%20208l60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M338%20208l-60%2096%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M234%20304h44%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%22174%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22338%22%20cy%3D%22208%22%20r%3D%2213%22%20fill%3D%22%23ffffff%22%2F%3E%0A%3C%2Fsvg%3E%0A">
+<link rel="apple-touch-icon" sizes="512x512" href="icon-512.png">
 <style>
   :root{
     --bg:#f3f4f6; --card:#ffffff; --line:#e5e7eb; --line-strong:#d5d8dd;
@@ -254,6 +254,10 @@
     .kpi{flex:0 0 46%;scroll-snap-align:start}
     .kpi:hover{transform:none}
   }
+  .pane-in-l{animation:paneL .22s ease both}
+  .pane-in-r{animation:paneR .22s ease both}
+  @keyframes paneL{from{opacity:.35;transform:translateX(-20px)}to{opacity:1;transform:none}}
+  @keyframes paneR{from{opacity:.35;transform:translateX(20px)}to{opacity:1;transform:none}}
   @media print{
     .tabs{display:none !important}
     body::before{display:none}
@@ -1089,18 +1093,58 @@
     if (bd <= sMax * 0.05) setS(best);
   });
 
-  // 移动端分栏
-  $('tabs').addEventListener('click', function (e) {
-    var b = e.target.closest('button');
-    if (!b) return;
-    document.body.setAttribute('data-tab', b.getAttribute('data-tab'));
-    Array.prototype.forEach.call(this.querySelectorAll('button'), function (x) {
-      x.classList.toggle('on', x === b);
+  // 移动端分栏：点击标签 / 左右滑动切换
+  var TAB_ORDER = ['params', 'geo', 'chart', 'data'];
+  function setTab(name, dir) {
+    if (TAB_ORDER.indexOf(name) < 0) return;
+    document.body.setAttribute('data-tab', name);
+    Array.prototype.forEach.call($('tabs').querySelectorAll('button'), function (x) {
+      x.classList.toggle('on', x.getAttribute('data-tab') === name);
     });
     if (state.res) {
       requestAnimationFrame(function () { renderGeo(state.res, state.s); renderCharts(state.res); });
     }
+    if (dir) {
+      var pane = name === 'params'
+        ? document.querySelector('.layout > .params')
+        : document.querySelector('.col-main > .card[data-pane="' + name + '"]');
+      if (pane) {
+        pane.classList.remove('pane-in-l', 'pane-in-r');
+        void pane.offsetWidth;
+        pane.classList.add(dir > 0 ? 'pane-in-r' : 'pane-in-l');
+      }
+    }
+  }
+
+  $('tabs').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    setTab(b.getAttribute('data-tab'), 0);
   });
+
+  // 左右滑动切换（避开滑块、按钮、图表、表格等交互区）
+  (function () {
+    var sx = 0, sy = 0, on = false;
+    document.addEventListener('touchstart', function (e) {
+      on = false;
+      if (e.touches.length !== 1 || window.innerWidth > 860) return;
+      var t = e.target;
+      if (t && t.closest && t.closest('input,button,select,textarea,svg,table,.kpis,.tabs')) return;
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY; on = true;
+    }, { passive: true });
+    document.addEventListener('touchend', function (e) {
+      if (!on) return;
+      on = false;
+      var t = e.changedTouches[0];
+      var dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+      var i = TAB_ORDER.indexOf(document.body.getAttribute('data-tab'));
+      if (i < 0) return;
+      var n = dx < 0 ? i + 1 : i - 1;
+      if (n < 0 || n >= TAB_ORDER.length) return;
+      setTab(TAB_ORDER[n], dx < 0 ? 1 : -1);
+    }, { passive: true });
+  })();
 
   // 理想曲线开关联动
   $('swIdeal').addEventListener('change', function () {
